@@ -1,6 +1,3 @@
-Welcome to the server wiki!
-
-# For dev
 
 ## Основные функциональные части
 
